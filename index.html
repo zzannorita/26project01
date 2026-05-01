@@ -3,45 +3,56 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="./style.css" />
+    <title>HOMEPAGEKOREA</title>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <header class="site-header">
-      <h1 class="logo">LOGO</h1>
-      <nav class="menu" aria-label="주 메뉴">
-        <ul>
-          <li><a href="#">회사소개</a></li>
-          <li><a href="#">제품소개</a></li>
-          <li><a href="#">온라인문의</a></li>
-          <li><a href="#">게시판</a></li>
-        </ul>
-      </nav>
-      <a class="contact-btn" href="#">CONTACT US</a>
-      <button
-        class="hamburger-btn"
-        type="button"
-        aria-label="모바일 메뉴 열기"
-        aria-expanded="false"
-        aria-controls="mobileDrawer"
-      >
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+    <header class="top-header">
+      <div class="top-header__inner">
+        <a class="logo" href="index.html">로고</a>
+        <nav aria-label="메인 메뉴">
+          <ul class="main-menu">
+            <li><a href="sub01.html">회사소개</a></li>
+            <li><a href="sub02.html">제품소개</a></li>
+            <li><a href="sub03.html">온라인문의</a></li>
+            <li><a href="sub04.html">게시판</a></li>
+          </ul>
+        </nav>
+        <button
+          class="hamburger-btn"
+          id="hamburgerBtn"
+          type="button"
+          aria-label="모바일 메뉴 열기"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </header>
-    <div class="mobile-overlay" id="mobileOverlay"></div>
-    <aside class="mobile-drawer" id="mobileDrawer" aria-label="모바일 메뉴">
-      <nav aria-label="모바일 주 메뉴">
-        <ul>
-          <li><a href="#">회사소개</a></li>
-          <li><a href="#">제품소개</a></li>
-          <li><a href="#">온라인문의</a></li>
-          <li><a href="#">게시판</a></li>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="drawer-header">
+        <button
+          class="drawer-close-btn"
+          id="drawerCloseBtn"
+          type="button"
+          aria-label="모바일 메뉴 닫기"
+        >
+          &times;
+        </button>
+      </div>
+      <nav aria-label="모바일 메뉴">
+        <ul class="drawer-menu">
+          <li><a href="sub01.html">회사소개</a></li>
+          <li><a href="sub02.html">제품소개</a></li>
+          <li><a href="sub03.html">온라인문의</a></li>
+          <li><a href="sub04.html">게시판</a></li>
         </ul>
       </nav>
-      <a class="contact-btn mobile-contact-btn" href="#">CONTACT US</a>
     </aside>
+
     <main class="main-content">
       <section class="hero-slider" aria-label="메인 비주얼 슬라이드">
         <div
@@ -58,7 +69,7 @@
         <div
           class="hero-slide"
           style="
-            background-image: url('https://images.unsplash.com/photo-1493244040629-496f6d136cc3?auto=format&fit=crop&w=1920&q=80');
+            background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80');
           "
         >
           <div class="hero-content">
@@ -137,7 +148,7 @@
           <article class="service-card">
             <img
               class="service-card-img"
-              src="https://images.unsplash.com/photo-1493244040629-496f6d136cc3?auto=format&fit=crop&w=600&q=80"
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80"
               alt="Smart Solutions"
             />
             <div class="service-card-body">
@@ -170,38 +181,56 @@
         </div>
       </section>
     </main>
+
     <footer class="site-footer">
-      <div class="footer-container">
-        <div class="footer-top">
-          <p class="footer-brand">HOMEPAGE KOREA</p>
-          <a href="#" class="footer-top-btn">TOP</a>
-        </div>
-        <div class="footer-main">
-          <div class="footer-info">
-            <strong>(주)홈페이지코리아</strong>
-            <p>
-              대표이사 김아무개 | 사업자등록번호 123-45-67890 | 통신판매업신고
-              2026-서울강남-1234
-            </p>
-            <p>
-              서울특별시 강남구 테헤란로 123, 4층 | TEL 02-1234-5678 | FAX
-              02-1234-9876
-            </p>
-            <p>
-              개인정보관리책임자 김아무개 | E-MAIL hello@homepagekorea.co.kr
-            </p>
-            <a href="#" class="footer-policy">개인정보처리방침</a>
+      <div class="site-footer__inner">
+        <section class="footer-company">
+          <a class="footer-logo" href="#">로고</a>
+          <p>홈페이지코리아</p>
+          <p>대표: 홍길동 | 사업자등록번호: 107-88-55192</p>
+          <p>
+            주소: 서울특별시 영등포구 경인로 775 에이스하이테크시티 2동 202호
+          </p>
+          <p>문의: sales@homepagekorea.com</p>
+          <p class="footer-copy">© 2026 HOMEPAGEKOREA. ALL RIGHTS RESERVED.</p>
+        </section>
+
+        <nav class="footer-nav" aria-label="푸터 메뉴">
+          <div class="footer-column">
+            <h3>회사소개</h3>
+            <ul>
+              <li><a href="#">인사말</a></li>
+              <li><a href="#">연혁</a></li>
+              <li><a href="#">오시는 길</a></li>
+            </ul>
           </div>
-          <nav class="footer-links" aria-label="푸터 메뉴">
-            <a href="#">회사소개</a>
-            <a href="#">제품소개</a>
-            <a href="#">온라인문의</a>
-            <a href="#">게시판</a>
-          </nav>
-        </div>
-        <p class="footer-copy">© 2026 HOMEPAGE KOREA. ALL RIGHTS RESERVED.</p>
+          <div class="footer-column">
+            <h3>제품소개</h3>
+            <ul>
+              <li><a href="#">대표 제품</a></li>
+              <li><a href="#">기능 안내</a></li>
+              <li><a href="#">도입 사례</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>온라인문의</h3>
+            <ul>
+              <li><a href="#">문의 접수</a></li>
+              <li><a href="#">견적 요청</a></li>
+              <li><a href="#">자주 묻는 질문</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>게시판</h3>
+            <ul>
+              <li><a href="#">공지사항</a></li>
+              <li><a href="#">자료실</a></li>
+              <li><a href="#">블로그</a></li>
+            </ul>
+          </div>
+        </nav>
       </div>
     </footer>
-    <script src="./script.js"></script>
+    <script src="js/script.js"></script>
   </body>
 </html>
